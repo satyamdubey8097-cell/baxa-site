@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baxa Automation | Websites & Business Systems, Mumbai</title>
+<meta name="description" content="Baxa Automation builds websites, Google presence and smart business systems for Mumbai businesses: caterers, security agencies and local services.">
+<meta property="og:title" content="Baxa Automation | Websites & Business Systems, Mumbai">
+<meta property="og:description" content="Websites that win trust, and systems that end month-end arguments. Built in Mumbai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06070b; --s1:#0d1017; --s2:#131722; --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+  --tx:#eef1f6; --mu:#8b93a7; --lime:#c8f169; --lime-2:#dcff8a; --vio:#8b7bff; --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:Sora,sans-serif;letter-spacing:-.035em;line-height:1.05}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:120px 0;position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border:1px solid var(--line-2);border-radius:999px;font-size:13px;color:var(--mu);background:rgba(255,255,255,.02)}
+.tag b{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+.h2{font-size:clamp(36px,5vw,64px);font-weight:700;margin-top:18px}
+.h2 span{color:var(--mu)}
+.lead{color:var(--mu);font-size:18px;max-width:560px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font:600 15px Sora,sans-serif;transition:.25s;border:0;cursor:pointer}
+.btn-l{background:var(--lime);color:#0a0d05}.btn-l:hover{background:var(--lime-2);transform:translateY(-2px);box-shadow:0 12px 30px -8px rgba(200,241,105,.5)}
+.btn-o{border:1px solid var(--line-2);color:var(--tx)}.btn-o:hover{background:rgba(255,255,255,.06)}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:min(1160px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 20px;border-radius:999px;background:rgba(13,16,23,.72);backdrop-filter:blur(16px);border:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px Sora,sans-serif;letter-spacing:-.03em}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--lime);display:grid;place-items:center;color:#0a0d05;font-style:normal;font-size:15px;transform:rotate(-8deg)}
+.logo small{font:500 12px Inter;color:var(--mu);letter-spacing:0;margin-left:2px}
+.nl{display:flex;gap:30px;font-size:14.5px;color:var(--mu)}
+.nl a:hover{color:var(--tx)}
+nav .btn{padding:11px 20px;font-size:14px}
+.mb{display:none;background:none;border:0;color:var(--tx);font-size:24px;cursor:pointer;padding:6px 10px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:150px 0 90px;overflow:hidden}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+.g1{width:620px;height:620px;background:rgba(139,123,255,.22);top:-160px;right:-120px}
+.g2{width:520px;height:520px;background:rgba(200,241,105,.13);bottom:-200px;left:-160px}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 40%,#000 20%,transparent 70%);opacity:.5}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:clamp(44px,6vw,84px);font-weight:800;margin:22px 0 26px}
+.hero h1 .l{color:var(--lime)}
+.hero h1 .s{display:inline-block;font-style:italic;font-weight:500;color:var(--mu)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.mini{display:flex;gap:28px;margin-top:46px;flex-wrap:wrap}
+.mini div{font-size:13.5px;color:var(--mu)}
+.mini b{display:block;font:700 22px Sora;color:var(--tx)}
+
+/* hero stack of product cards */
+.stack{position:relative;height:580px}
+.fc{position:absolute;background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line-2);border-radius:20px;padding:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.fc small{font-size:11px;color:var(--mu);text-transform:uppercase;letter-spacing:.12em}
+.fc h5{font:700 15px Sora;margin:4px 0 12px}
+.c1{width:330px;top:0;left:0;padding:0;overflow:hidden}
+.c1 .bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.c1 .bar i{width:9px;height:9px;border-radius:50%;background:#2a3040}
+.c1 .url{margin-left:8px;font-size:11px;color:var(--mu);background:#0a0c12;border-radius:6px;padding:1px 10px}
+.c1 .pv{height:180px;background:linear-gradient(100deg,rgba(10,22,40,.95),rgba(10,22,40,.35)),url("https://images.unsplash.com/photo-1725561282012-5c4d302d7f69?w=700&q=70&auto=format&fit=crop") center/cover;padding:20px}
+.c1 .pv b{display:block;font:800 21px Sora;line-height:1.1;color:#fff}.c1 .pv b span{color:#f5c451}
+.c1 .pv em{display:inline-block;margin-top:14px;font-style:normal;font-size:11px;font-weight:700;background:#e0a82e;color:#0a1628;padding:6px 12px;border-radius:999px}
+.c1 .ft{padding:12px 14px;font-size:12px;color:var(--mu);display:flex;justify-content:space-between}
+.c2{width:270px;top:190px;right:-10px;z-index:2;animation-delay:-2.3s}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.kp div{background:#0a0c12;border-radius:12px;padding:10px}
+.kp span{font-size:10.5px;color:var(--mu)}
+.kp b{display:block;font:800 20px Sora}
+.kp .v b{color:var(--lime)}.kp .n b{color:#ffb35c}
+.feed{margin-top:10px;font-size:12px}
+.feed div{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line);color:var(--mu)}
+.feed div span:first-child{color:var(--tx)}
+.c3{width:240px;bottom:0;left:0;z-index:3;animation-delay:-4.6s}
+.pr{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.pr i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;background:var(--lime);color:#0a0d05}
+.pr.p i{background:#262b38;color:var(--mu)}
+.pr span{margin-left:auto;font-size:11.5px;color:var(--mu)}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--lime)}
+.live::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime);animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.2}}
+
+/* marquee */
+.mq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;overflow:hidden;white-space:nowrap}
+.mq div{display:inline-flex;gap:56px;animation:mq 38s linear infinite;font:600 22px Sora;color:#3a4150}
+.mq span::after{content:"✦";margin-left:56px;color:var(--lime)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* truth section */
+.truth{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.qs{display:grid;gap:14px}
+.q{display:flex;gap:16px;align-items:flex-start;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--s1)}
+.q b{flex:none;font:800 15px Sora;color:var(--lime);width:34px}
+.q p{color:var(--mu);font-size:15.5px}.q p strong{color:var(--tx);font-weight:600}
+
+/* products bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:60px}
+.bx{background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line);border-radius:var(--r);padding:34px;position:relative;overflow:hidden;transition:border-color .3s}
+.bx:hover{border-color:var(--line-2)}
+.bx .k{font-size:12.5px;color:var(--mu);text-transform:uppercase;letter-spacing:.14em}
+.bx h3{font-size:clamp(26px,2.6vw,36px);margin:14px 0 14px}
+.bx p{color:var(--mu);max-width:440px}
+.bx ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.bx li{display:flex;gap:10px;font-size:15px}
+.bx li::before{content:"→";color:var(--lime)}
+.b1{grid-column:span 4}.b2{grid-column:span 2}.b3{grid-column:span 3}.b4{grid-column:span 3}
+.pill{position:absolute;top:28px;right:28px;font-size:12px;font-weight:600;padding:6px 12px;border-radius:999px}
+.pl{background:rgba(200,241,105,.12);color:var(--lime);border:1px solid rgba(200,241,105,.3)}
+.pv2{background:rgba(139,123,255,.12);color:#b3a9ff;border:1px solid rgba(139,123,255,.3)}
+.b1 .gp{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.gcard{flex:1;min-width:200px;background:#0a0c12;border:1px solid var(--line);border-radius:16px;padding:16px}
+.gcard small{font-size:11px;color:var(--mu)}
+.gcard b{display:block;font:700 15px Sora;margin-top:3px}
+.stars{color:#ffc542;font-size:13px;letter-spacing:1px}
+.b2 .big{font:800 88px Sora;color:var(--lime);line-height:1;margin-top:10px}
+.b2 .big small{font-size:28px}
+
+/* demos */
+.demos{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+.dm{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--s1);display:block;transition:.35s}
+.dm:hover{transform:translateY(-6px);border-color:var(--line-2)}
+.dm .im{height:300px;background-size:cover;background-position:center;position:relative}
+.dm .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,var(--s1))}
+.dm .tx{padding:26px 28px 30px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.dm h4{font-size:24px}.dm p{color:var(--mu);font-size:14.5px;margin-top:6px}
+.dm .ar{flex:none;width:52px;height:52px;border-radius:50%;background:var(--lime);color:#0a0d05;display:grid;place-items:center;font-size:22px;transition:.3s}
+.dm:hover .ar{transform:rotate(-45deg)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.st{padding:28px;border-top:2px solid var(--line-2);transition:border-color .3s}
+.st:hover{border-color:var(--lime)}
+.st b{font:800 15px Sora;color:var(--lime)}
+.st h4{font-size:21px;margin:14px 0 10px}
+.st p{color:var(--mu);font-size:15px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.wy{padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--s1)}
+.wy .e{font-size:30px}
+.wy h4{font-size:20px;margin:16px 0 8px}
+.wy p{color:var(--mu);font-size:15px}
+
+/* team */
+.team{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:18px;margin-top:56px}
+.tm{padding:30px;border:1px solid var(--line);border-radius:var(--r);background:var(--s1)}
+.av{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font:800 24px Sora;color:#0a0d05}
+.tm h4{font-size:22px;margin-top:18px}.tm p{color:var(--mu);font-size:15px;margin-top:6px}
+.tm.city{background:linear-gradient(180deg,rgba(6,7,11,.2),rgba(6,7,11,.9)),url("https://images.unsplash.com/photo-1710582308582-55cc0c461c4e?w=900&q=70&auto=format&fit=crop") center/cover;display:flex;flex-direction:column;justify-content:flex-end;min-height:260px}
+
+/* faq */
+.faq{max-width:860px;margin:50px auto 0}
+details{border-bottom:1px solid var(--line);padding:24px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:600 19px Sora;letter-spacing:-.02em}
+summary::after{content:"+";color:var(--lime);font-size:26px;line-height:1;transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mu);margin-top:12px}
+
+/* cta */
+.cta-box{border-radius:32px;padding:80px 60px;background:radial-gradient(circle at 85% 20%,rgba(139,123,255,.35),transparent 50%),radial-gradient(circle at 10% 100%,rgba(200,241,105,.22),transparent 50%),var(--s1);border:1px solid var(--line-2);display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+.cta-box h2{font-size:clamp(38px,5vw,66px)}
+.cta-box h2 span{color:var(--lime)}
+form{display:grid;gap:12px}
+input,select{width:100%;padding:16px 18px;border-radius:14px;border:1px solid var(--line-2);background:rgba(6,7,11,.6);color:var(--tx);font:inherit;font-size:15px}
+input::placeholder{color:#5d6577}
+input:focus,select:focus{outline:0;border-color:var(--lime)}
+select option{background:var(--s1)}
+form .btn{justify-content:center}
+.or{font-size:13.5px;color:var(--mu);text-align:center}.or a{color:var(--lime)}
+
+footer{padding:60px 0 40px;border-top:1px solid var(--line);margin-top:120px}
+.fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.fg p{color:var(--mu);font-size:14px;margin-top:10px;max-width:320px}
+.fl{display:flex;gap:60px;flex-wrap:wrap;font-size:14px}
+.fl b{display:block;font-family:Sora;margin-bottom:10px}
+.fl a,.fl span{display:block;color:var(--mu);margin-bottom:6px}
+.fl a:hover{color:var(--tx)}
+.huge{font:800 clamp(80px,20vw,280px) Sora;letter-spacing:-.06em;line-height:.8;margin-top:60px;background:linear-gradient(180deg,#1b202c,var(--bg));-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center;user-select:none}
+.copy{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#5d6577;font-size:13px;margin-top:20px}
+
+.wa{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(37,211,102,.4);z-index:60}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1040px){
+  .nl{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:18px;padding:24px;background:var(--s1);border:1px solid var(--line);border-radius:22px}
+  .nl.open{display:flex}.mb{display:block}nav>.btn{display:none}
+  .hero-grid,.truth,.cta-box{grid-template-columns:1fr}
+  .stack{height:520px;max-width:560px;margin:0 auto;width:100%}
+  .b1,.b2,.b3,.b4{grid-column:span 6}
+  .demos{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .why{grid-template-columns:1fr 1fr}
+  .team{grid-template-columns:1fr 1fr}.tm.city{grid-column:span 2}
+}
+@media(max-width:640px){
+  section{padding:84px 0}
+  .hero{padding:120px 0 60px}
+  .kp span{font-size:9.5px;white-space:nowrap}.kp b{font-size:17px}.feed span:last-child{font-size:11px}.stack{height:560px}.c1{width:280px}.c2{width:230px;top:200px;right:0}.c3{width:215px;left:0}
+  .steps,.why,.team{grid-template-columns:1fr}.tm.city{grid-column:auto}
+  .bx{padding:26px}.pill{position:static;display:inline-block;margin-bottom:12px}
+  .cta-box{padding:44px 24px;border-radius:24px}
+  .dm .im{height:210px}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<nav>
+  <a class="logo" href="#top"><i>B</i>baxa<small>automation</small></a>
+  <div class="nl" id="nl"><a href="#products">Products</a><a href="#demos">Live demos</a><a href="#process">How we work</a><a href="#faq">FAQ</a></div>
+  <a class="btn btn-l" href="#contact">Get a free demo</a>
+  <button class="mb" aria-label="Menu" onclick="nl.classList.toggle('open')">☰</button>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="gridbg"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="tag"><b></b>Made in Mumbai · for Mumbai businesses</span>
+      <h1>Your business, <span class="l">online</span> and on <span class="s">autopilot.</span></h1>
+      <p class="lead">We build websites that make customers trust you, and simple systems that end month-end arguments. For caterers, security agencies and every local business that's still running on registers and WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-l" href="#contact">Get a free demo in your name →</a>
+        <a class="btn btn-o" href="#demos">See live demos</a>
+      </div>
+      <div class="mini"><div><b>10 days</b>Website live</div><div><b>70% less</b>than market price</div><div><b>Hinglish</b>WhatsApp support</div></div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <div class="fc c1"><div class="bar"><i></i><i></i><i></i><span class="url">yourbusiness.in</span></div>
+        <div class="pv"><b>Trained guards.<br><span>Proof of every round.</span></b><em>Get a Free Site Survey →</em></div>
+        <div class="ft"><span>Website + Google profile</span><span>★ 4.9</span></div></div>
+      <div class="fc c2"><small>Meal counter · today</small><h5>Smart canteen <span class="live">Live</span></h5>
+        <div class="kp"><div><span>Total</span><b id="kT">412</b></div><div class="v"><span>Veg</span><b id="kV">238</b></div><div class="n"><span>Non-veg</span><b id="kN">174</b></div></div>
+        <div class="feed" id="feed"></div></div>
+      <div class="fc c3"><small>Night patrol · round 3</small><h5>Guard patrol proof</h5>
+        <div id="pts"></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="mq"><div id="mq"></div></div>
+
+<section>
+  <div class="wrap truth">
+    <div class="rv">
+      <span class="tag"><b></b>The honest truth</span>
+      <h2 class="h2">Good work isn't enough anymore. <span>People Google you first.</span></h2>
+    </div>
+    <div class="qs rv">
+      <div class="q"><b>01</b><p><strong>No website = no trust.</strong> A company's admin team searches "caterers near me" or "security agency Andheri". If you're not there, your competitor gets the call.</p></div>
+      <div class="q"><b>02</b><p><strong>Registers get lost. Counts get disputed.</strong> Month-end, the client says "we didn't take that many meals" and you can't prove it.</p></div>
+      <div class="q"><b>03</b><p><strong>WhatsApp groups aren't a system.</strong> Selfies, photos and messages everywhere, and nothing you can show as proof.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv"><span class="tag"><b></b>What we build</span><h2 class="h2">Three things. <span>Done properly.</span></h2></div>
+    <div class="bento">
+      <div class="bx b1 rv"><span class="k">01 · Websites</span><span class="pill pl">Ready today</span>
+        <h3>A website that makes people say "ye log professional hain."</h3>
+        <p>Fast, mobile-first, made around your real work. Plus your Google Business Profile, set up properly so you show up on Maps.</p>
+        <div class="gp">
+          <div class="gcard"><small>Google Search</small><b>caterers near me</b><span class="stars">★★★★★</span> <small>Your business, on top</small></div>
+          <div class="gcard"><small>WhatsApp enquiry</small><b>"Need lunch for 120 staff"</b><small>Straight from your website</small></div>
+        </div></div>
+      <div class="bx b2 rv"><span class="k">Price</span><h3 style="margin-bottom:0">Market rate is too high.</h3><div class="big">70<small>% less</small></div><p>Same quality as big agencies, without the big-agency bill.</p></div>
+      <div class="bx b3 rv"><span class="k">02 · Smart Meal Management</span><span class="pill pl">Live in Mumbai</span>
+        <h3>Every meal counted. No more month-end fights.</h3>
+        <p>Already running live every day at a corporate canteen in Mumbai.</p>
+        <ul><li>Employees tap a card or scan a QR at the counter</li><li>Live Total, Veg and Non-Veg counts</li><li>Monthly report that matches the bill exactly</li></ul></div>
+      <div class="bx b4 rv"><span class="k">03 · Guard Patrol Proof</span><span class="pill pv2">Pilot open</span>
+        <h3>Know your guard is awake. Every round.</h3>
+        <p>For security agencies. Runs on the guard's own phone, nothing to install at the site.</p>
+        <ul><li>QR stickers at gate, parking, terrace</li><li>Live selfie with GPS and time on every scan</li><li>Missed rounds flagged, monthly proof for clients</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="demos">
+  <div class="wrap">
+    <div class="rv"><span class="tag"><b></b>Live demos</span><h2 class="h2">Don't take our word. <span>Open one.</span></h2><p class="lead">These are real sample websites we built. Tap one on your phone.</p></div>
+    <div class="demos">
+      <a class="dm rv" href="https://demo.baxa.in/security/" target="_blank" rel="noopener"><div class="im" style="background-image:url('https://images.unsplash.com/photo-1725561282012-5c4d302d7f69?w=1000&q=75&auto=format&fit=crop')"></div><div class="tx"><div><h4>Security agency website</h4><p>Guards, services, patrol proof, site-survey form</p></div><span class="ar">↗</span></div></a>
+      <a class="dm rv" href="https://demo.baxa.in/" target="_blank" rel="noopener"><div class="im" style="background-image:url('https://images.unsplash.com/photo-1788145651577-a494b3931321?w=1000&q=75&auto=format&fit=crop')"></div><div class="tx"><div><h4>Corporate caterer website</h4><p>Canteen services, kitchen, live meal dashboard</p></div><span class="ar">↗</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="rv"><span class="tag"><b></b>How we work</span><h2 class="h2">From call to live <span>in 10 days.</span></h2></div>
+    <div class="steps rv">
+      <div class="st"><b>01</b><h4>A quick call</h4><p>We understand your business in 10 minutes. No jargon, Hindi or English, your choice.</p></div>
+      <div class="st"><b>02</b><h4>Free demo in your name</h4><p>We send you a sample website with your name on it, so you see it before you pay anything.</p></div>
+      <div class="st"><b>03</b><h4>Live in 10 days</h4><p>Your photos, your details, your domain. Google profile set up too.</p></div>
+      <div class="st"><b>04</b><h4>We look after it</h4><p>Changes, updates and support on WhatsApp. You run the business, we run the tech.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv"><span class="tag"><b></b>Why Baxa</span><h2 class="h2">Small team. <span>Serious work.</span></h2></div>
+    <div class="why">
+      <div class="wy rv"><div class="e">📍</div><h4>Local, not a call centre</h4><p>We're in Mumbai. We can come to your office, kitchen or site.</p></div>
+      <div class="wy rv"><div class="e">🗣️</div><h4>We speak your language</h4><p>Hinglish on the phone, simple words on WhatsApp. No tech talk.</p></div>
+      <div class="wy rv"><div class="e">🧾</div><h4>Clear pricing</h4><p>One quote, in writing, before we start. No surprise bills later.</p></div>
+      <div class="wy rv"><div class="e">👀</div><h4>See it before you pay</h4><p>Every client gets a free sample in their own name first.</p></div>
+      <div class="wy rv"><div class="e">🔒</div><h4>It's yours</h4><p>Your domain, your website, your data. Always.</p></div>
+      <div class="wy rv"><div class="e">⚡</div><h4>Built for real work</h4><p>Our meal system runs in a live canteen every day, not just in a demo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv"><span class="tag"><b></b>The team</span><h2 class="h2">Hi, we're <span>Baxa.</span></h2></div>
+    <div class="team">
+      <div class="tm rv"><div class="av" style="background:var(--lime)">S</div><h4>Satyam</h4><p>Builds the websites and systems. If it runs on a screen, Satyam made it.</p></div>
+      <div class="tm rv"><div class="av" style="background:var(--vio);color:#fff">A</div><h4>Aarvi</h4><p>Your first call. Understands your business and makes sure you get exactly what you need.</p></div>
+      <div class="tm city rv"><h4>Based in Mumbai</h4><p>Working with caterers, security agencies and local businesses across the city.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:20px">
+  <div class="wrap">
+    <div class="rv" style="text-align:center"><span class="tag"><b></b>FAQ</span><h2 class="h2">Questions? <span>Fair.</span></h2></div>
+    <div class="faq rv">
+      <details><summary>How much does a website cost?</summary><p>It depends on what you need, but we're about 70% cheaper than the usual market rate. You get a clear written quote after we see your requirement, and a free sample first.</p></details>
+      <details><summary>How long does it take?</summary><p>Usually 10 working days from the day we get your photos and details.</p></details>
+      <details><summary>I don't understand tech. Is that a problem?</summary><p>Not at all. That's our job. You tell us about your business on a call, we handle everything else.</p></details>
+      <details><summary>Will I be able to make changes later?</summary><p>Yes. Just send us a WhatsApp message and we'll update it for you.</p></details>
+      <details><summary>Can I see the meal system working?</summary><p>Yes. It runs live every day at a corporate canteen in Mumbai, and we can show you a demo on a call or in person.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="cta-box rv">
+      <div><h2>Let's make your business look as good as it <span>actually is.</span></h2><p class="lead">Tell us who you are. We'll send a free sample website in your name, no strings attached.</p></div>
+      <form id="enq">
+        <input name="name" required placeholder="Your name">
+        <input name="biz" required placeholder="Business name">
+        <input name="phone" required placeholder="Phone number" inputmode="tel">
+        <select name="need"><option>A website for my business</option><option>Meal management system</option><option>Guard patrol system</option><option>Google Business Profile</option><option>Not sure, let's talk</option></select>
+        <button class="btn btn-l" type="submit">Send on WhatsApp →</button>
+        <p class="or">or call us: <a href="tel:+919967672640">+91 99676 72640</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="#top"><i>B</i>baxa<small>automation</small></a><p>Websites, Google presence and smart business systems for Mumbai businesses.</p></div>
+      <div class="fl">
+        <div><b>Explore</b><a href="#products">Products</a><a href="#demos">Live demos</a><a href="#process">How we work</a></div>
+        <div><b>Contact</b><a href="tel:+919967672640">+91 99676 72640</a><a href="https://wa.me/919967672640" target="_blank" rel="noopener">WhatsApp</a><span>Mumbai, India</span></div>
+      </div>
+    </div>
+    <div class="huge">baxa</div>
+    <div class="copy"><span>© <span id="yr"></span> Baxa Automation. All rights reserved.</span><span>baxa.in</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/919967672640?text=Hi%20Baxa%20Automation%2C%20I%20saw%20your%20website." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const WA='919967672640';
+
+/* marquee */
+const ind=['Corporate caterers','Security agencies','Housing societies','Coaching classes','Clinics','Gyms','Facility services','Event caterers','Packers & movers','Interior designers'];
+document.getElementById('mq').innerHTML=[...ind,...ind].map(t=>`<span>${t}</span>`).join('');
+
+/* meal counter card */
+const ppl=[['Rahul S.','v'],['Imran K.','n'],['Priya M.','v'],['Arjun P.','n'],['Sneha D.','v'],['Fatima R.','n']];
+let T=412,V=238,N=174,i=0;const feed=document.getElementById('feed');
+function meal(){const [n,t]=ppl[i++%ppl.length];const r=document.createElement('div');
+  r.innerHTML=`<span>✓ ${n}</span><span>${t==='v'?'Veg':'Non-veg'} · ${new Date().toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'})}</span>`;
+  feed.prepend(r);while(feed.children.length>3)feed.lastChild.remove();T++;t==='v'?V++:N++;kT.textContent=T;kV.textContent=V;kN.textContent=N}
+for(let k=0;k<3;k++)meal();setInterval(meal,2400);
+
+/* patrol card */
+const PTS=['Main gate','Parking B1','Terrace'];let s=0;const pts=document.getElementById('pts');
+function pat(){pts.innerHTML=PTS.map((p,k)=>`<div class="pr ${k<s?'':'p'}"><i>${k<s?'✓':k+1}</i>${p}<span>${k<s?'02:'+String(4+k*7).padStart(2,'0'):'pending'}</span></div>`).join('');s=s>=PTS.length?0:s+1}
+pat();setInterval(pat,1700);
+
+/* enquiry to WhatsApp */
+document.getElementById('enq').addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));
+  const t=`Hi Baxa Automation 👋\n\nName: ${d.name}\nBusiness: ${d.biz}\nPhone: ${d.phone}\nI'm interested in: ${d.need}`;
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')});
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('#nl a').forEach(a=>a.addEventListener('click',()=>nl.classList.remove('open')));
+</script>
+</body>
+</html>

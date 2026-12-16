@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baxa.in/sitemap.xml
