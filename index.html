@@ -536,7 +536,7 @@ footer{padding:80px 0 30px}
       <div><a class="logo" href="#top"><span class="bd">BAXA</span><small>Automation<br>Mumbai</small></a><p>Websites and smart systems for Mumbai businesses. MSME registered.</p></div>
       <div class="fl">
         <div><b>Explore</b><a href="#route">Who we serve</a><a href="#reel">Our work</a><a href="#journey">How it works</a><a href="#fare">Pricing</a></div>
-        <div><b>Live demos</b><a href="https://demo.baxa.in/security/" target="_blank" rel="noopener">Security agency</a><a href="https://demo.baxa.in/" target="_blank" rel="noopener">Corporate caterer</a></div>
+        <div><b>Live demos</b><a href="https://demo.baxa.in/security/" target="_blank" rel="noopener">Security agency</a><a href="https://demo.baxa.in/" target="_blank" rel="noopener">Corporate caterer</a><a href="https://demo.baxa.in/housekeeping/" target="_blank" rel="noopener">Housekeeping</a><a href="https://demo.baxa.in/manpower/" target="_blank" rel="noopener">Manpower agency</a><a href="https://demo.baxa.in/hostel/" target="_blank" rel="noopener">Hostel &amp; PG</a><a href="https://demo.baxa.in/coaching/" target="_blank" rel="noopener">Coaching classes</a><a href="https://demo.baxa.in/gym/" target="_blank" rel="noopener">Gym</a></div>
         <div><b>Contact</b><a href="tel:+919967672640">+91 99676 72640</a><a href="https://wa.me/919967672640" target="_blank" rel="noopener">WhatsApp</a><span>Mumbai, India</span></div>
       </div>
     </div>
@@ -572,11 +572,11 @@ new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect()
 const ST=[
  {k:'Caterers',h:'कैटरर्स',why:'Company admin teams search "caterers near me" and check your website before they call you.',sys:'Smart meal counter: card or QR tap, live Veg / Non-veg count, and a month-end report that matches your bill.',st:'live',demo:'https://demo.baxa.in/'},
  {k:'Security agencies',h:'सिक्योरिटी',why:'Offices and societies ask for your licence, services and client list before they give you a contract.',sys:'Guard patrol proof: QR points at the site, live selfie with GPS and time, missed rounds flagged.',st:'pilot',demo:'https://demo.baxa.in/security/'},
- {k:'Housekeeping',h:'हाउसकीपिंग',why:'The same corporate buyers as caterers, and their vendor onboarding asks for your website.',sys:'Staff attendance with a site-wise report that matches your invoice.',st:'req'},
- {k:'Manpower',h:'मैनपावर',why:'Companies and job seekers both check you online. Fake agencies make trust a big issue.',sys:'Attendance and timesheets for every staff member you deploy.',st:'req'},
- {k:'Hostels & PG',h:'हॉस्टल / पीजी',why:"Students and parents won't book without photos, rules and fees online.",sys:'Entry log and mess meal count, using our meal system.',st:'req'},
- {k:'Coaching classes',h:'कोचिंग क्लासेस',why:'Parents search, compare results and read reviews before admission.',sys:'Student attendance with a WhatsApp alert to parents, plus fee tracking.',st:'req'},
- {k:'Gyms',h:'जिम',why:'People search "gym near me" and compare photos, timings and fees.',sys:'Member entry by card, plan-expiry alerts and fee reminders.',st:'req'}];
+ {k:'Housekeeping',h:'हाउसकीपिंग',why:'The same corporate buyers as caterers, and their vendor onboarding asks for your website.',sys:'Staff attendance with a site-wise report that matches your invoice.',st:'req',demo:'https://demo.baxa.in/housekeeping/'},
+ {k:'Manpower',h:'मैनपावर',why:'Companies and job seekers both check you online. Fake agencies make trust a big issue.',sys:'Attendance and timesheets for every staff member you deploy.',st:'req',demo:'https://demo.baxa.in/manpower/'},
+ {k:'Hostels & PG',h:'हॉस्टल / पीजी',why:"Students and parents won't book without photos, rules and fees online.",sys:'Entry log and mess meal count, using our meal system.',st:'req',demo:'https://demo.baxa.in/hostel/'},
+ {k:'Coaching classes',h:'कोचिंग क्लासेस',why:'Parents search, compare results and read reviews before admission.',sys:'Student attendance with a WhatsApp alert to parents, plus fee tracking.',st:'req',demo:'https://demo.baxa.in/coaching/'},
+ {k:'Gyms',h:'जिम',why:'People search "gym near me" and compare photos, timings and fees.',sys:'Member entry by card, plan-expiry alerts and fee reminders.',st:'req',demo:'https://demo.baxa.in/gym/'}];
 const BADGE={live:['live','System live in Mumbai'],pilot:['pilot','System in pilot'],req:['req','System on request']};
 const line=$('#line'),trn=$('#trn'),panel=$('#panel'),stm=$('#stm');let cur=0,auto=true;
 const X=i=>6+i*(88/(ST.length-1));
